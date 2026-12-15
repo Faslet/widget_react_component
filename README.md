@@ -112,7 +112,7 @@ npm install
 
 Pushing a tag such as `v1.2.3` runs the [publish workflow](.github/workflows/publish-package.yml),
 tests and builds the package, and publishes version `1.2.3` using npm trusted publishing (OIDC).
-The workflow uses Node.js 24 and npm 11.5.1 or newer, with no `NPM_TOKEN` secret required.
+The workflow uses Node.js 26 and npm 11.5.1 or newer, with no `NPM_TOKEN` secret required.
 
 Before publishing, configure a GitHub Actions Trusted Publisher in the npm settings for
 `@faslet/react-widget` with organization `Faslet`, repository `widget_react_component`,
